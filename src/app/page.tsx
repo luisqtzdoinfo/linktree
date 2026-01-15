@@ -8,17 +8,18 @@ import { Separator } from '@/components/ui/separator';
 
 export default function Home() {
   return (
-    <div 
+    <div
       className="bg-background font-body text-foreground"
       style={{
-        backgroundImage: 'url(https://i.postimg.cc/cJQDSNDQ/Whats-App-Image-2026-01-14-at-02-07-51.jpg)',
+        backgroundImage:
+          'url(https://i.postimg.cc/cJQDSNDQ/Whats-App-Image-2026-01-14-at-02-07-51.jpg)',
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         backgroundRepeat: 'no-repeat',
         backgroundAttachment: 'fixed',
       }}
     >
-      <div className="bg-background/80 backdrop-blur-sm">
+      <div className="bg-black/50">
         <Header />
         <main className="flex min-h-screen flex-col items-center pt-24 sm:pt-28">
           <div className="w-full max-w-md space-y-10 px-4 pb-16">
