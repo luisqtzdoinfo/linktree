@@ -11,7 +11,7 @@ export default function Home() {
     <div 
       className="bg-background font-body text-foreground"
       style={{
-        backgroundImage: 'url(https://i.postimg.cc/6pFSKcBn/gemini-aurora-thumbnail-4g-e74822ff0ca4259beb718.png)',
+        backgroundImage: 'url(https://i.postimg.cc/cJQDSNDQ/Whats-App-Image-2026-01-14-at-02-07-51.jpg)',
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         backgroundRepeat: 'no-repeat',
