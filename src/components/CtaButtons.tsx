@@ -2,7 +2,7 @@ import { Button } from '@/components/ui/button';
 
 const ctaButtons = [
   { text: '🚀 COMEÇAR AGORA MINHA VIRADA FINANCEIRA', href: '#' },
-  { text: 'EU QUERO TER A MENTALIDADE DE AÇO', href: '#' },
+  { text: '🧠 EU QUERO TER A MENTALIDADE DE AÇO', href: '#' },
   { text: '🔥 Destravar Agora', href: '#' },
 ];
 
