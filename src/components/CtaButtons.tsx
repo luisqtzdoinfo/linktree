@@ -3,7 +3,7 @@ import { Button } from '@/components/ui/button';
 const ctaButtons = [
   { text: '🚀 COMEÇAR AGORA MINHA VIRADA FINANCEIRA', href: 'https://pay.cakto.com.br/yhju2c8?affiliate=X8W3Ravx' },
   { text: '🧠 EU QUERO TER A MENTALIDADE DE AÇO', href: 'https://mentalidadedeaco.netlify.app/' },
-  { text: '📈 APRENDA A VIRALIZAR NAS DUAS REDES', href: 'https://pay.cakto.com.br/gizrfup_654479' },
+  { text: '📈 APRENDA A VIRALIZAR NAS DUAS REDES', href: 'https://pay.cakto.com.br/5h8p2qs?affiliate=hW2WzJiC' },
 ];
 
 export default function CtaButtons() {
