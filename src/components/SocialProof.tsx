@@ -5,7 +5,7 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 const testimonials = [
   {
-    quote: "Finalmente um método que funciona! Bati minha meta em 6 meses.",
+    quote: "Finalmente achei a mina de ouro do digital que ninguém me contava, fiz minha primeira venda em 7 dias.",
     name: "Juliana S.",
     avatar: "JS",
     image: PlaceHolderImages.find(img => img.id === 'testimonial-1')?.imageUrl || ''
