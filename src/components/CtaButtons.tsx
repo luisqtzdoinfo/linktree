@@ -1,7 +1,7 @@
 import { Button } from '@/components/ui/button';
 
 const ctaButtons = [
-  { text: '🚀 Acessar o Método', href: '#' },
+  { text: 'COMEÇAR AGORA MINHA VIRADA FINANCEIRA', href: '#' },
   { text: '📘 Conhecer o Conteúdo', href: '#' },
   { text: '🔥 Destravar Agora', href: '#' },
 ];
