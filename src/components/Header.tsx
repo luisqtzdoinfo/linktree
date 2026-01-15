@@ -2,9 +2,9 @@ import { ShieldCheck } from 'lucide-react';
 
 export default function Header() {
   return (
-    <header className="fixed top-0 z-50 w-full border-b border-border/50 bg-background/80 backdrop-blur-sm">
+    <header className="fixed top-0 z-50 w-full border-b border-border/20 bg-background/80 backdrop-blur-lg">
       <div className="mx-auto flex max-w-md flex-col items-center justify-center p-4 text-center">
-        <h1 className="font-headline text-xl font-bold text-foreground">
+        <h1 className="font-headline text-xl font-bold tracking-wide text-foreground">
           Destrave o Segredo do Milhão
         </h1>
         <p className="mt-1 flex items-center gap-1.5 text-sm text-muted-foreground">

@@ -8,47 +8,47 @@ body {
 
 @layer base {
   :root {
-    --background: 0 0% 98%; /* #FAFAFA */
-    --foreground: 0 0% 13%; /* #212121 */
-    --card: 0 0% 100%;
-    --card-foreground: 0 0% 13%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 13%;
-    --primary: 51 100% 50%; /* #FFD700 */
-    --primary-foreground: 0 0% 13%;
-    --secondary: 0 0% 94%;
-    --secondary-foreground: 0 0% 9%;
-    --muted: 0 0% 94%;
-    --muted-foreground: 0 0% 45.1%;
-    --accent: 0 0% 92%;
-    --accent-foreground: 0 0% 9%;
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 89.8%;
-    --input: 0 0% 89.8%;
-    --ring: 51 100% 50%;
-    --radius: 0.75rem;
-  }
-  .dark {
-    --background: 0 0% 10%;
-    --foreground: 0 0% 98%;
-    --card: 0 0% 12%;
+    --background: 240 10% 3.9%; /* Deep Black/Graphite */
+    --foreground: 0 0% 98%; /* Soft Off-White */
+    --card: 240 10% 7%;
     --card-foreground: 0 0% 98%;
-    --popover: 0 0% 10%;
+    --popover: 240 10% 3.9%;
     --popover-foreground: 0 0% 98%;
-    --primary: 51 100% 50%;
-    --primary-foreground: 0 0% 13%;
-    --secondary: 0 0% 18%;
+    --primary: 45 80% 55%; /* Elegant Gold */
+    --primary-foreground: 240 10% 3.9%;
+    --secondary: 240 5% 15%;
     --secondary-foreground: 0 0% 98%;
-    --muted: 0 0% 18%;
-    --muted-foreground: 0 0% 63.9%;
-    --accent: 0 0% 22%;
+    --muted: 240 5% 15%;
+    --muted-foreground: 240 5% 65%;
+    --accent: 240 5% 20%;
     --accent-foreground: 0 0% 98%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 22%;
-    --input: 0 0% 22%;
-    --ring: 51 100% 50%;
+    --border: 45 80% 55% / 0.2; /* Subtle Gold Border */
+    --input: 240 5% 15%;
+    --ring: 45 80% 55%;
+    --radius: 0.75rem;
+  }
+  .dark {
+    --background: 240 10% 3.9%; /* Deep Black/Graphite */
+    --foreground: 0 0% 98%; /* Soft Off-White */
+    --card: 240 10% 7%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 45 80% 55%; /* Elegant Gold */
+    --primary-foreground: 240 10% 3.9%;
+    --secondary: 240 5% 15%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 5% 15%;
+    --muted-foreground: 240 5% 65%;
+    --accent: 240 5% 20%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 45 80% 55% / 0.2; /* Subtle Gold Border */
+    --input: 240 5% 15%;
+    --ring: 45 80% 55%;
   }
 }
 
