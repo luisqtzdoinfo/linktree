@@ -7,13 +7,13 @@ const testimonials = [
     quote: "Finalmente um método que funciona! Bati minha meta em 6 meses.",
     name: "Juliana S.",
     avatar: "JS",
-    image: "https://picsum.photos/seed/10/40/40"
+    image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjgzMzU2NDV8MA&ixlib=rb-4.1.0&q=80&w=1080"
   },
   {
     quote: "Didática incrível e suporte sensacional. Recomendo de olhos fechados.",
     name: "Marcos P.",
     avatar: "MP",
-    image: "https://picsum.photos/seed/11/40/40"
+    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjgzMzU2NDV8MA&ixlib=rb-4.1.0&q=80&w=1080"
   },
 ];
 
